@@ -1,0 +1,70 @@
+{
+  "name": "sys-sleep-wifi",
+  "program_id": "0x4200000053574946",
+  "program_id_range_min": "0x4200000053574946",
+  "program_id_range_max": "0x4200000053574946",
+  "main_thread_stack_size": "0x00004000",
+  "main_thread_priority": 44,
+  "default_cpu_id": 3,
+  "is_retail": true,
+  "pool_partition": 2,
+  "is_64_bit": true,
+  "address_space_type": 1,
+  "filesystem_access": {
+    "permissions": "0x200000"
+  },
+  "service_access": [
+    "fsp-srv", "psc:m",
+    "lbl", "omm", "nifm:s"
+  ],
+  "service_host": [],
+  "kernel_capabilities": [
+    {
+      "type": "kernel_flags",
+      "value": {
+        "highest_thread_priority": 63,
+        "lowest_thread_priority": 24,
+        "lowest_cpu_id": 3,
+        "highest_cpu_id": 3
+      }
+    },
+    {
+      "type": "syscalls",
+      "value": {
+        "svcGetSystemTick": "0x1e",
+        "svcExitProcess": "0x07",
+        "svcSleepThread": "0x0b",
+        "svcCloseHandle": "0x16",
+        "svcResetSignal": "0x17",
+        "svcWaitSynchronization": "0x18",
+        "svcArbitrateLock": "0x1a",
+        "svcArbitrateUnlock": "0x1b",
+        "svcConnectToNamedPort": "0x1f",
+        "svcSendSyncRequest": "0x21"
+      }
+    },
+    {
+      "type": "min_kernel_version",
+      "value": "0x0030"
+    },
+    {
+      "type": "handle_table_size",
+      "value": 64
+    },
+    {
+      "type": "debug_flags",
+      "value": {
+        "allow_debug": false,
+        "force_debug": false,
+        "force_debug_prod": false
+      }
+    }
+  ],
+  "system_resource_size": "0x0",
+  "version": "0x0",
+  "signature_key_generation": 0,
+  "optimize_memory_allocation": false,
+  "disable_device_address_space_merge": false,
+  "enable_alias_region_extra_size": false,
+  "prevent_code_reads": false
+}
